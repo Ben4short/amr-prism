@@ -24,8 +24,9 @@ and can be hosted on GitHub Pages.
   via PBP5) kept separate from acquired determinants.
 - **Multimodal import**: AMRFinderPlus tables, AST tables, narrative text, JSON datasets,
   and evidence images.
-- **Lab results entry**: a 50-isolate study scaffold with direct S/I/R entry, optional MIC or
-  zone diameter, progress tracking, and CSV export for Excel.
+- **Lab results entry**: a 50-isolate study dataset with AMRFinderPlus gene calls already
+  embedded, direct S/I/R entry, optional MIC or zone diameter, progress tracking, and CSV
+  export for Excel.
 - **Concordance matrix** with concordance, observed SIR, and gene-presence views.
 - **Reasoning lab** for tracing one isolate from molecular evidence to phenotype.
 - **Ask AMR Prism** chat with a Conversation/Visual toggle; visual answers render annotated
@@ -49,23 +50,34 @@ for imported images. A local static server is recommended.
 
 ## Final-year study workflow
 
-The app boots into a blank **50-isolate study template**: 10 strains each of *Escherichia
+The app boots into the **50-isolate study dataset**: 10 strains each of *Escherichia
 coli*, *Proteus mirabilis*, *Klebsiella pneumoniae*, *Enterococcus spp.*, and
 *Pseudomonas aeruginosa*. The analysis panel is fixed to eight drugs: ampicillin,
 amoxicillin, cefuroxime, ceftriaxone, cefepime, ciprofloxacin, gentamicin, and imipenem.
 
-1. **Load the study template** from the Overview or Import data view. Isolate IDs run from
-   `EC-01` to `PA-10`.
-2. **Import the AMRFinderPlus resistance gene table** for the public genomes. Use the
-   isolate IDs in the study template as the `Isolate` / `Sample` column so gene calls merge
-   into the correct isolate.
-3. **Enter the lab AST results** in **Lab results**. Choose S, I, or R for each isolate and
+AMRFinderPlus gene calls for all 50 genomes are already embedded in `assets/js/data.js`.
+They were retrieved from NCBI Pathogen Detection (MicroBIGG-E), which runs AMRFinderPlus
+on public assemblies, using the GenBank assembly paired with each RefSeq genome in
+`study/genomes.csv`. Provenance, software/database versions, and full source rows are in
+`study/amrfinder_out/`. The gene calls can be regenerated with:
+
+```bash
+python study/fetch_ncbi_amrfinder.py
+python study/build_study_data.py
+```
+
+`study/run_amrfinder.py` is also included for running AMRFinderPlus directly on a Linux
+machine (not available natively on Windows) if you want a fresh local screen instead.
+A methods summary is written to `study/amrfinder_report.md`.
+
+1. **Open the study dataset** — it loads by default. Isolate IDs run from `EC-01` to `PA-10`.
+2. **Enter the lab AST results** in **Lab results**. Choose S, I, or R for each isolate and
    drug. Optionally record an MIC in mg/L, or a zone diameter with the `mm` suffix (for
    example `18 mm`). If only an MIC is entered, the knowledge-base breakpoint interprets it.
-4. **Download the blank lab CSV** if the results are being collected in Excel first. The
+3. **Download the blank lab CSV** if the results are being collected in Excel first. The
    long-format template has one row per isolate and drug and can be re-imported through
    **Import data** as an AST table.
-5. **Review concordance** in the Overview, Concordance matrix, and Reasoning lab, then
+4. **Review concordance** in the Overview, Concordance matrix, and Reasoning lab, then
    generate the PDF report.
 
 The synthetic 13-isolate demo remains available from **Import data → Load demo** for
@@ -146,7 +158,7 @@ index.html                 App shell and script order
 assets/css/styles.css      Dashboard styling
 assets/js/knowledge.js     Drugs, species, intrinsic rules, axioms
 assets/js/genes.js         Gene/mechanism knowledge base
-assets/js/data.js          Synthetic teaching dataset and 50-isolate study scaffold
+assets/js/data.js          Synthetic teaching dataset and 50-isolate study gene calls
 assets/js/engine.js        Parsers, MIC/SIR interpretation, dataset merge
 assets/js/reasoner.js      First-principles concordance engine
 assets/js/charts.js        Dependency-free SVG charts
@@ -154,6 +166,11 @@ assets/js/pdf.js           Minimal PDF writer and SVG rasterizer
 assets/js/report.js        Report assembly and HTML preview
 assets/js/chat.js          Intent routing and conversational/visual answers
 assets/js/app.js           View rendering and application controller
+study/genomes.csv          50 public RefSeq assemblies and organism options
+study/fetch_ncbi_amrfinder.py  Retrieve published AMRFinderPlus calls
+study/build_study_data.py  Rebuild the importable JSON, report, and embedded data.js
+study/amrfinder_out/       Raw NCBI results, combined TSV, status, and summaries
+study/amrfinder_report.md  Methods and per-isolate gene-call counts
 ```
 
 ## Deployment
@@ -163,5 +180,7 @@ No server-side code is required.
 
 ## Disclaimer
 
-AMR Prism is intended for research, teaching, and demonstration. The bundled dataset is
-synthetic. Do not use the app as the sole basis for patient care.
+AMR Prism is intended for research, teaching, and demonstration. The default study dataset
+uses public genomes with published AMRFinderPlus gene calls and blank lab results; the
+teaching demo is synthetic. Breakpoints and intrinsic rules are illustrative defaults.
+Do not use the app as the sole basis for patient care.

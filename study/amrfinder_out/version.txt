@@ -1,0 +1,4 @@
+Source: NCBI Pathogen Detection MicroBIGG-E (AMRFinderPlus output)
+Software version: 4.2.7
+Database version: 2026-03-24.1
+Observed versions: 4.2.5 / 2025-12-03.1 (73 rows); 4.2.7 / 2026-01-21.1 (748 rows); 4.2.7 / 2026-03-24.1 (840 rows); 4.2.7 / 2026-05-15.1 (91 rows); 4.2.7 / 2026-08-07.1 (122 rows)

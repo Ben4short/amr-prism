@@ -316,12 +316,11 @@ window.AMR = window.AMR || {};
     const dets = determinantsFor(isolate);
     const phenotypes = {};
     (isolate.phenotypes || []).forEach(function (p) { phenotypes[p.drug] = p; });
-    const drugIds = E.uniq(Object.keys(phenotypes).concat(
-      dets.reduce(function (acc, d) { return acc.concat(Object.keys(d.overrides || {})); }, [])
-    ));
+    const drugIds = Object.keys(phenotypes);
     // A dataset can define a focused drug panel (the final-year study uses
     // eight drugs). Always keep any drug that actually has a phenotype so
-    // imported extra results are never silently hidden.
+    // imported extra results are never silently hidden. Determinant overrides
+    // are applied within the panel; they must not expand it by themselves.
     const panel = (drugPanel && drugPanel.length) ? drugPanel : Object.keys(KB.DRUGS);
     const allDrugIds = E.uniq(panel.concat(drugIds));
     const findings = [];

@@ -1,0 +1,352 @@
+[
+  {
+    "asm_acc": "GCA_059814845.1",
+    "target_acc": "PDT003314690.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-05-15.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_059814805.1",
+    "target_acc": "PDT003314689.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-05-15.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_057319355.1",
+    "target_acc": "PDT003206309.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_057319315.1",
+    "target_acc": "PDT003206307.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_057319255.1",
+    "target_acc": "PDT003206304.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_057319235.1",
+    "target_acc": "PDT003206303.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_057319155.1",
+    "target_acc": "PDT003206299.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_057319055.1",
+    "target_acc": "PDT003206295.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_057220915.1",
+    "target_acc": "PDT003203451.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_057128565.1",
+    "target_acc": "PDT003196490.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_056485925.1",
+    "target_acc": "PDT003162864.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_056485905.1",
+    "target_acc": "PDT003162863.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_056485875.1",
+    "target_acc": "PDT003162862.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_056485845.1",
+    "target_acc": "PDT003162860.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_053078305.1",
+    "target_acc": "PDT002954438.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_050156185.1",
+    "target_acc": "PDT002758880.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_043187905.1",
+    "target_acc": "PDT002421088.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-08-07.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_038403595.1",
+    "target_acc": "PDT002144287.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-05-15.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_029023785.1",
+    "target_acc": "PDT001654039.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_023093935.1",
+    "target_acc": "PDT001293337.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_022869665.1",
+    "target_acc": "PDT001285154.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_022749215.1",
+    "target_acc": "PDT001277597.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_022699345.1",
+    "target_acc": "PDT001277585.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_022699305.1",
+    "target_acc": "PDT001277583.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_020911805.1",
+    "target_acc": "PDT001185291.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_019977575.1",
+    "target_acc": "PDT001132817.1",
+    "amrfinderplus_version": "4.2.5",
+    "refgene_db_version": "2025-12-03.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_013201115.1",
+    "target_acc": "PDT000753270.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_011045595.1",
+    "target_acc": "PDT000702369.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_009697285.1",
+    "target_acc": "PDT000635499.2",
+    "amrfinderplus_version": "4.2.5",
+    "refgene_db_version": "2025-12-03.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_006364295.1",
+    "target_acc": "PDT000526535.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-08-07.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_900639535.1",
+    "target_acc": "PDT000436680.2",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-08-07.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_003697165.2",
+    "target_acc": "PDT000399799.2",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_000008865.2",
+    "target_acc": "PDT000004527.3",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "NUCLEOTIDE"
+  },
+  {
+    "asm_acc": "GCA_003018455.1",
+    "target_acc": "PDT000300555.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_002853715.1",
+    "target_acc": "PDT000276017.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_002208645.1",
+    "target_acc": "PDT000221503.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_002180235.1",
+    "target_acc": "PDT000217099.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_002085605.1",
+    "target_acc": "PDT000201446.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_002007625.1",
+    "target_acc": "PDT000191034.2",
+    "amrfinderplus_version": "4.2.5",
+    "refgene_db_version": "2025-12-03.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_001720945.1",
+    "target_acc": "PDT000203993.2",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-08-07.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_001457615.1",
+    "target_acc": "PDT000097165.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_001045685.1",
+    "target_acc": "PDT000068980.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_000981825.1",
+    "target_acc": "PDT000063440.1",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_000005845.2",
+    "target_acc": "PDT000019291.2",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "NUCLEOTIDE"
+  },
+  {
+    "asm_acc": "GCA_000069965.1",
+    "target_acc": "PDT000005256.2",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-05-15.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_000210475.1",
+    "target_acc": "PDT000007740.2",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_000013265.1",
+    "target_acc": "PDT000004709.2",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_000010385.1",
+    "target_acc": "PDT000004596.2",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  },
+  {
+    "asm_acc": "GCA_000006765.1",
+    "target_acc": "PDT000004441.2",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-01-21.1",
+    "amrfinderplus_analysis_type": "NUCLEOTIDE"
+  },
+  {
+    "asm_acc": "GCA_000019645.1",
+    "target_acc": "PDT000004992.2",
+    "amrfinderplus_version": "4.2.7",
+    "refgene_db_version": "2026-03-24.1",
+    "amrfinderplus_analysis_type": "COMBINED"
+  }
+]

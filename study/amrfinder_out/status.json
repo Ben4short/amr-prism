@@ -1,0 +1,10 @@
+{
+  "source": "NCBI Pathogen Detection MicroBIGG-E (AMRFinderPlus output)",
+  "genomes": 50,
+  "assemblies_with_targets": 50,
+  "isolate_rows_returned": 50,
+  "all_element_rows_returned": 1874,
+  "amr_rows_written": 966,
+  "software_version": "4.2.7",
+  "database_version": "2026-03-24.1"
+}
